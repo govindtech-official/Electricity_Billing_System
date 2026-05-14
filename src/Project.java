@@ -4,6 +4,7 @@ import javax.swing.*;
 
 public class Project extends JFrame implements ActionListener{
     Project(){
+        new conn();
         super("Electricity Billing System");
 
         setSize(1500,800);
